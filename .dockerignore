@@ -1,0 +1,12 @@
+# Only send application sources and build inputs to Docker.
+**
+!pyproject.toml
+!README.md
+!LICENSE
+!src/multi_agent_rag/*.py
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/vite.config.js
+!frontend/index.html
+!frontend/main.jsx
+!frontend/style.css
